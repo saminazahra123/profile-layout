@@ -1,0 +1,148 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    /* background-color: aqua; */
+    border: none;
+    padding: 10px 20px;
+}
+.para-1{
+    /* color: palevioletred; */
+    width: 25%;
+    display: inline-block;
+    padding: 20px 30px;
+}
+.heda-1{
+    width: 30%;
+    display: inline-block;
+    text-align: center;
+    padding: 20px 30px;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+    /* padding: 20px 30px; */
+}
+.heda-2{
+    display: inline-block;
+    width: 15%;
+    padding: 10px 20px;
+}
+.btn-6{
+    background-color: black;
+    color: white;
+    width: 100px;
+    height: 20px;
+    border-radius: 10%;
+}
+.heda-3{
+    width: 30%;
+    padding: 20px 30px;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+input{
+    width: 250px;
+    border-radius: 5%;
+}
+/* .button{
+    color: white;
+    background-color: black;
+    border-radius: 20%;
+    padding: 20px 30px;
+} */
+.para-2{
+    font-size: 15;
+}
+.img-1{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.img-2{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: -20px;
+}
+.img-3{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: -20px;
+}
+.para-3{
+    display: inline-block;
+    font: 9;
+}
+.heda-4{
+    display: inline-block;
+    width: 35%;
+    margin-bottom: 30px;
+    padding: 20px 30px;
+}
+.footer{
+    background-color: black;
+    border: none;
+    padding: 10px 20px;
+}
+.last-1{
+    color: white;
+    font-size: 5;
+    display: inline-block;
+    border-radius: 30%;
+}
+i{
+    display: inline-block;
+}
+.extra{
+    border: none;
+    width: 200px;
+}
+.last-2{
+    display: inline-block;
+    border-radius: 35%;
+}
+.btn-1{
+    border-radius: 50%;
+    background-color: blueviolet;
+    border: none;
+    display: inline-block;
+}
+.btn-2{
+    border-radius: 20%;
+    background-color: orange;
+    border: none;
+    display: inline-block;
+}
+.btn-3{
+    border-radius: 20%;
+    background-color: coral;
+    border: none;
+    display: inline-block;
+}
+.btn-4{
+    border-radius: 20%;
+    background-color: blue;
+    border: none;
+    display: inline-block;
+}
+.last-3{
+    display: inline-block;
+    border-radius: 35%;
+}
+.lastpara{
+  
+    /* display: inline-block; */
+    font: 90;
+    color: white;
+    width: 350px;
+    padding: 10px 30px;
+    margin-right: 20px;
+}
